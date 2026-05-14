@@ -20,3 +20,7 @@ Projeto CRUD de usuários desenvolvido com JavaScript puro.
 - Validação
 - Estruturação de código
 - Persistência de dados
+
+## Deploy
+Projeto online:
+https://user-management-crud-eight.vercel.app/
